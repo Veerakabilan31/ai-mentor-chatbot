@@ -1,0 +1,2 @@
+streamlit
+openai==3.66.0
