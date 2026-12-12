@@ -1,6 +1,6 @@
 # AI Engineering Mentor (Live Chatbot)
 
-**[Try the live app](your-app-link-here)**
+**[Try the live app](https://veera-ai-mentor.streamlit.app/)**
 
 A chatbot that explains AI engineering topics in simple words, built with a free LLM API (Groq) and Streamlit.
 
